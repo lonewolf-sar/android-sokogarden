@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:background="#21B7C8"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SignUp">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:text="Sign Up"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:padding="10dp"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:id="@+id/user"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-condensed-light"
+        android:padding="12dp"
+        android:layout_margin="40dp"
+
+        android:background="@drawable/edittext"
+        android:hint="Username"
+        android:drawableTint="#8BC34A"
+        android:drawablePadding="12dp"
+        android:drawableStart="@android:drawable/ic_menu_myplaces"
+        android:inputType="text"
+        />
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="40dp"
+        android:background="@drawable/edittext"
+        android:drawableStart="@android:drawable/ic_dialog_email"
+        android:drawablePadding="10dp"
+        android:drawableTint="#8BC34A"
+        android:fontFamily="sans-serif-condensed-light"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="10dp"
+
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:id="@+id/phone"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-condensed-light"
+        android:padding="10dp"
+        android:layout_margin="40dp"
+        android:background="@drawable/edittext"
+        android:hint="phone(optional)"
+        android:drawableTint="#8BC34A"
+        android:drawablePadding="10dp"
+        android:drawableStart="@android:drawable/ic_menu_call"
+        android:inputType="phone"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:id="@+id/pass"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-condensed-light"
+        android:padding="10dp"
+        android:layout_margin="40dp"
+        android:background="@drawable/edittext"
+        android:hint="password"
+        android:drawableTint="#8BC34A"
+        android:drawablePadding="10dp"
+        android:drawableStart="@android:drawable/ic_lock_idle_lock"
+        android:inputType="textPassword"
+
+
+        />
+
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SignUp"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:padding="10dp"
+        android:textStyle="bold"
+        android:id="@+id/signUp"
+        android:textSize="12sp"
+        android:layout_marginTop="20dp"
+        android:height="48dp"
+        android:layout_margin="30dp"
+        />
+    <TextView
+    android:layout_width="wrap_content"
+    android:id="@+id/signUplink"
+    android:layout_height="match_parent"
+    android:text="Already have an account? Sign In"
+    android:layout_gravity="center"
+    android:focusable="true"
+    android:clickable="true"
+    android:textSize="15sp"
+    android:textColor="@color/white"
+
+    />
+
+
+</LinearLayout>
